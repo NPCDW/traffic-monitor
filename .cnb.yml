@@ -1,7 +1,7 @@
 $:
   vscode:
     - docker:
-        image: docker.cnb.cool/my-codespace/dev-image/rust:latest
+        image: docker.cnb.cool/my-codespace/dev-image-build/rust:latest
       services:
         - vscode
         - docker
